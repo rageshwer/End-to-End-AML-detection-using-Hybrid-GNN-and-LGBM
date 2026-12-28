@@ -10,14 +10,6 @@ The project demonstrates the complete lifecycle of a production-ready Graph Mach
 
 ---
 
-#  Live Demo
-
-**Interactive Demo**
-
-http://13.232.88.197:8501/
-
-> **Note**
->
 > The application evaluates transactions from the unseen test period (**Timesteps 35–49**) using pre-computed graph embeddings generated during the leak-proof training pipeline.
 >
 > Simply enter a transaction ID (0–16669) to obtain:
