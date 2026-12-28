@@ -3,7 +3,7 @@ numpy
 matplotlib
 seaborn
 scikit-learn
-torch
+torch==2.15
 torch-geometric
 streamlit
 lightgbm
